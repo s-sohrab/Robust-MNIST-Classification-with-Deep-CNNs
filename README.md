@@ -24,7 +24,7 @@ Out of 10,000 test images, the baseline model misclassified only **105 images** 
 ## 🚀 How to Use
 1. Clone the repository:
    ```bash
-   git clone https://github.com/s-sohrab/Ablation-Study-of-CNN-Architectures-on-MNIST.git
+   git clone https://github.com/s-sohrab/Robust-MNIST-Classification-with-Deep-CNNs.git
 Install dependencies:
 
 bash
